@@ -1,0 +1,7 @@
+{
+  "pod_name": "payment-api-7d9",
+  "namespace": "prod",
+  "status": "CrashLoopBackOff",
+  "logs": "ModuleNotFoundError: No module named app",
+  "events": "Back-off restarting failed container"
+}
